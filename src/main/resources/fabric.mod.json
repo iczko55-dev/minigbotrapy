@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "autominingbot",
+  "version": "${version}",
+  "name": "Auto Mining Bot + AutoPay",
+  "description": "Auto-kopanie rud w boxie 3D (/pos1, /pos2) oraz AutoPay (/pay) z GUI.",
+  "authors": ["you"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.automining.ModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
